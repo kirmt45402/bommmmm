@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "api/telegram.js": {
+      "runtime": "nodejs18.x"
+    },
+    "api/download.js": {
+      "runtime": "nodejs18.x"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/$1"
+    }
+  ]
+}

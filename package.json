@@ -1,0 +1,9 @@
+{
+  "name": "document-viewer",
+  "version": "1.0.0",
+  "description": "Document viewer application",
+  "scripts": {
+    "build": "echo 'No build step required - static files ready'"
+  },
+  "private": true
+}
